@@ -1,0 +1,37 @@
+"""Centralized filenames and subpaths under data/."""
+
+RAW_HISTORICAL_DIR = "raw/historical"
+RAW_INCREMENTAL_DIR = "raw/incremental"
+STAGING_DIR = "staging"
+WAREHOUSE_DIR = "warehouse"
+MARTS_DIR = "marts"
+LOGS_DIR = "logs"
+REFERENCE_DIR = "reference"
+
+HISTORICAL_CSV = "sales_history.csv"
+CURSOR_FILE = "ingestion_cursor.json"
+STAGING_ORDERS = "orders_clean.json"
+STAGING_CUSTOMERS = "customers_clean.json"
+STAGING_PRODUCTS = "products_clean.json"
+
+DIM_CUSTOMERS = "dim_customers.json"
+DIM_PRODUCTS = "dim_products.json"
+DIM_DATES = "dim_dates.json"
+FACT_SALES = "fact_sales.json"
+
+MART_DAILY = "sales_summary_by_day.json"
+MART_MONTHLY = "sales_summary_by_month.json"
+MART_CATEGORY = "sales_summary_by_category.json"
+MART_COUNTRY = "sales_summary_by_country.json"
+MART_CUSTOMER = "customer_summary.json"
+MART_TOP_PRODUCTS = "top_products.json"
+MART_PAYMENT = "payment_method_split.json"
+MART_ORDER_STATUS = "order_status_split.json"
+MART_SEGMENT = "segment_performance.json"
+
+LATEST_RUN_SUMMARY = "latest_run_summary.json"
+DQ_REPORT = "data_quality_report.json"
+API_READY_OVERVIEW = "api_overview.json"
+CUSTOMER_FEATURES = "customer_features.json"
+
+RUNS_INDEX = "runs_index.json"
